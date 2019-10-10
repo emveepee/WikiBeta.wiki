@@ -1,1 +1,1 @@
-[Config.xml](https://github.com/emveepee/Testing/wiki/Configuration.Advanced)
+[Link to v4 Config.xml](https://github.com/emveepee/Testing/wiki/Configuration.Advanced)
