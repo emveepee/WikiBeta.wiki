@@ -1,11 +1,14 @@
-Introduction to NextPVR
-Installing NextPVR
-Setting up NextPVR using the web application
-Using the web application.
-Clients
-Utilities and addons
-Advanced
-Glossary
+[Introduction to NextPVR](Introduction)
+[Installing NextPVR](Installation)
+[Setting up NextPVR using the web application](Setup.Web)
+[Using the web application](Client.web)
+[Clients](Client)
+[Utilities and addons](Utilites)
+[Advanced Topics](Advanced)
+[Glossary](Glossary)
+
+
+***
 
 [V4 Official wiki](http://www.nextpvr.com/nwiki/pmwiki.php)
 
