@@ -1,6 +1,6 @@
 [Introduction to NextPVR](Introduction)
 
-[Installing NextPVR](Installation)
+[Installing NextPVR Server](Installation)
 
 [Setting up NextPVR using the web application](Setup.Web)
 
