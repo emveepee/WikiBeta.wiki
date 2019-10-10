@@ -1,10 +1,6 @@
 [Introduction to NextPVR](Introduction)
 
-[Installing NextPVR](Installation)
-- on Windows
-- on Linux
-- on Mac
-- on Docker
+[Installing NextPVR server ](Installation)
 
 [Setting up NextPVR using the web application](Setup.Web)
 
