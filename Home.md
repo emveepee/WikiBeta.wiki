@@ -26,9 +26,8 @@
 
 [Glossary](Glossary)
 
-``
-[Support Forum](http://forums.nextpvr.com/) | [About](http://www.nextpvr.com/#about) | [Donate](http://nextpvr.com/donate.html)
- | [Contact sub](http://www.nextpvr.com/#contact)
-``
+---
+<sub><sub>[Support Forum](http://forums.nextpvr.com/) | [About](http://www.nextpvr.com/#about) | [Donate](http://nextpvr.com/donate.html) | [Contact](http://www.nextpvr.com/#contact)</sub></sub>
+---
 
 
