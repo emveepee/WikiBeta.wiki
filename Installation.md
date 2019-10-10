@@ -1,0 +1,4 @@
+- on Windows
+- on Linux
+- on Mac
+- on Docker
