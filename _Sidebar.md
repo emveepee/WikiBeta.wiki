@@ -1,3 +1,4 @@
+[NextPVR Wiki Home](Home)
 [Introduction to NextPVR](Introduction)
 
 [Installing NextPVR Server](Installation)
