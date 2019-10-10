@@ -1,10 +1,17 @@
 [Introduction to NextPVR](Introduction)
+
 [Installing NextPVR](Installation)
+
 [Setting up NextPVR using the web application](Setup.Web)
+
 [Using the web application](Client.web)
+
 [Clients](Client)
+
 [Utilities and addons](Utilites)
+
 [Advanced Topics](Advanced)
+
 [Glossary](Glossary)
 
 
