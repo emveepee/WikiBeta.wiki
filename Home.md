@@ -1,4 +1,5 @@
 [Introduction to NextPVR](Introduction)
+
 [Installing NextPVR](Installation)
 - on Windows
 - on Linux
