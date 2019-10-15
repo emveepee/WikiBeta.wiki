@@ -459,3 +459,9 @@ Unmanaged.dll
 
 /Settings/StreamingProfile/SelectedProfile
 
+DeviceHostWindows
+
+/Settings/HDPVR/WaitLongerBeforeRecordingCapture
+
+/Settings/HDPVR/WaitLongerDelay
+
